@@ -1,0 +1,125 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* SigmaFlow Design System - Personal Productivity OS */
+
+@layer base {
+  :root {
+    /* Base colors - Light theme */
+    --background: 0 0% 100%;
+    --foreground: 224 71% 4%;
+
+    /* Card system */
+    --card: 0 0% 100%;
+    --card-foreground: 224 71% 4%;
+
+    /* Popover system */
+    --popover: 0 0% 100%;
+    --popover-foreground: 224 71% 4%;
+
+    /* Primary brand - Willow purple gradient */
+    --primary: 258 90% 66%;
+    --primary-foreground: 0 0% 98%;
+    --primary-glow: 269 100% 75%;
+
+    /* Secondary system */
+    --secondary: 220 14% 96%;
+    --secondary-foreground: 220 9% 46%;
+
+    /* Muted system */
+    --muted: 220 14% 96%;
+    --muted-foreground: 220 9% 46%;
+
+    /* Accent system */
+    --accent: 258 90% 66%;
+    --accent-foreground: 0 0% 98%;
+
+    /* Destructive system */
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
+
+    /* Ring colors for the three core areas */
+    --ring-work: 217 91% 60%;        /* Bright blue for work focus */
+    --ring-study: 271 81% 56%;       /* Purple for learning */
+    --ring-health: 142 71% 45%;      /* Green for health */
+
+    /* Status colors */
+    --success: 142 71% 45%;
+    --warning: 38 92% 50%;
+    --info: 217 91% 60%;
+
+    /* Border and input */
+    --border: 220 13% 91%;
+    --input: 220 13% 91%;
+    --ring: 258 90% 66%;
+
+    /* Gradients - Willow style */
+    --gradient-primary: linear-gradient(135deg, hsl(258 90% 66%), hsl(269 100% 75%));
+    --gradient-work: linear-gradient(135deg, hsl(var(--ring-work)) 0%, hsl(var(--ring-work) / 0.8) 100%);
+    --gradient-study: linear-gradient(135deg, hsl(var(--ring-study)) 0%, hsl(var(--ring-study) / 0.8) 100%);
+    --gradient-health: linear-gradient(135deg, hsl(var(--ring-health)) 0%, hsl(var(--ring-health) / 0.8) 100%);
+
+    /* Shadows - Willow style */
+    --shadow-glow: 0 0 40px hsl(258 90% 66% / 0.15);
+    --shadow-ring: 0 4px 20px hsl(258 90% 66% / 0.1);
+    --shadow-card: 0 2px 8px hsl(258 90% 66% / 0.08);
+
+    /* Animations */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-bounce: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+
+    --radius: 1rem;
+
+    /* Sidebar system */
+    --sidebar-background: 0 0% 100%;
+    --sidebar-foreground: 224 71% 4%;
+    --sidebar-primary: 217 91% 60%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 220 14% 96%;
+    --sidebar-accent-foreground: 224 71% 4%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217 91% 60%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+/* Custom utility classes */
+@layer utilities {
+  .ring-glow {
+    box-shadow: var(--shadow-ring);
+  }
+  
+  .gradient-primary {
+    background: var(--gradient-primary);
+  }
+  
+  .gradient-work {
+    background: var(--gradient-work);
+  }
+  
+  .gradient-study {
+    background: var(--gradient-study);
+  }
+  
+  .gradient-health {
+    background: var(--gradient-health);
+  }
+  
+  .transition-smooth {
+    transition: var(--transition-smooth);
+  }
+  
+  .transition-bounce {
+    transition: var(--transition-bounce);
+  }
+}
